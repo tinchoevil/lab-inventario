@@ -1,0 +1,1 @@
+ALTER TABLE `instituciones` ADD `es_demo` integer DEFAULT false NOT NULL;

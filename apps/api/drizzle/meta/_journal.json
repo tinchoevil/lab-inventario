@@ -1,0 +1,48 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1796245671596,
+      "tag": "0000_aspiring_ravenous",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796332485760,
+      "tag": "0001_mysterious_falcon",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1796674465345,
+      "tag": "0002_serious_callisto",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1796762438250,
+      "tag": "0003_sad_ben_grimm",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1796934608242,
+      "tag": "0004_yielding_kronos",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1797026223501,
+      "tag": "0005_long_thor_girl",
+      "breakpoints": true
+    }
+  ]
+}
